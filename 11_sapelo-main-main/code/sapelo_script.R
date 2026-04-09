@@ -131,7 +131,7 @@ xgb_grid <- grid_latin_hypercube(
   min_n(),
   learn_rate(),
   trees(),
-  size = 3
+  size = 20
 )
 
 xgb_grid
@@ -359,4 +359,4 @@ ggsave(plot = vip,
        width = 9,
        dpi = 600)
 
-knitr::purl("04-07_sapelo.qmd", output = "sapelo_script.R", documentation = 0)
+#knitr::purl("04-07_sapelo_partial.qmd", output = "sapelo_script.R", documentation = 0)
